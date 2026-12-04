@@ -41,6 +41,9 @@
     "node": ">=18.0.0"
   },
   "overrides": {
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.1",
+    "mocha": {
+      "glob": "^14.0.6"
+    }
   }
 }
