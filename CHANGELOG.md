@@ -1,3 +1,12 @@
+## [1.12.4](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.12.3...v1.12.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** drop pull_request_target from greetings, now blocked by GitHub ([#135](https://github.com/Pradumnasaraf/OpenSource-API/issues/135)) ([c763ebe](https://github.com/Pradumnasaraf/OpenSource-API/commit/c763ebe6ce62f23b893d26bb1380445d87805c5c))
+
+
+
 ## [1.12.3](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.12.2...v1.12.3) (2026-12-04)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * change API to ES6 ([#55](https://github.com/Pradumnasaraf/OpenSource-API/issues/55)) ([3007755](https://github.com/Pradumnasaraf/OpenSource-API/commit/3007755593cc6fd862eda741b267cf81f1ed57af))
-
-
-
-## [1.11.2](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.11.1...v1.11.2) (2023-05-31)
-
-
-### Bug Fixes
-
-* compose mongo version + change action secret ([3d1c291](https://github.com/Pradumnasaraf/OpenSource-API/commit/3d1c291b912ee4327e9fd9dfe57c60890e1a0ccf))
 
 
 
