@@ -1,3 +1,12 @@
+## [1.12.1](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.12.0...v1.12.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump glob to 14.0.6 to resolve security alert ([#133](https://github.com/Pradumnasaraf/OpenSource-API/issues/133)) ([0e8e6e6](https://github.com/Pradumnasaraf/OpenSource-API/commit/0e8e6e66b52ae8859e2b979b27727b1ed9155c18))
+
+
+
 # [1.12.0](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.11.2...v1.12.0) (2023-06-24)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * add config file support ([f296b53](https://github.com/Pradumnasaraf/OpenSource-API/commit/f296b5358ff4302ee12e15f1fdbb96cdbd7286b7))
-
-
-
-# [1.10.0](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.9.2...v1.10.0) (2023-02-02)
-
-
-### Features
-
-* Added urlencoded bodyparser support ([2289156](https://github.com/Pradumnasaraf/OpenSource-API/commit/228915643d8e8b27c39c14da1e9f16fde3c87198))
 
 
 
