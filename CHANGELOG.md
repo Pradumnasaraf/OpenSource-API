@@ -1,3 +1,12 @@
+## [1.12.2](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.12.1...v1.12.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** use GITHUB_TOKEN for releases and start publish workflows directly ([#134](https://github.com/Pradumnasaraf/OpenSource-API/issues/134)) ([1881c97](https://github.com/Pradumnasaraf/OpenSource-API/commit/1881c975ef10517077725e2f6b34b85128c73e9f))
+
+
+
 ## [1.12.1](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.12.0...v1.12.1) (2026-12-04)
 
 
@@ -31,15 +40,6 @@
 ### Bug Fixes
 
 * Add version to GHCR and DockerHub images ([83bf3aa](https://github.com/Pradumnasaraf/OpenSource-API/commit/83bf3aac35f45e8d13bff7010483bdef71e00b32))
-
-
-
-# [1.11.0](https://github.com/Pradumnasaraf/OpenSource-API/compare/v1.10.0...v1.11.0) (2023-02-10)
-
-
-### Features
-
-* add config file support ([f296b53](https://github.com/Pradumnasaraf/OpenSource-API/commit/f296b5358ff4302ee12e15f1fdbb96cdbd7286b7))
 
 
 
